@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RM.Adp.RPA.Server", "RM.Adp.RPA.Server\RM.Adp.RPA.Server.csproj", "{B62CBB18-1D82-4CC0-B936-B168DE0D6E08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RM.Adp.RPA.Intf", "RM.Adp.RPA.Intf\RM.Adp.RPA.Intf.csproj", "{50CE915F-4189-4F13-82F0-9E8F1015DEAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B62CBB18-1D82-4CC0-B936-B168DE0D6E08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B62CBB18-1D82-4CC0-B936-B168DE0D6E08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B62CBB18-1D82-4CC0-B936-B168DE0D6E08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B62CBB18-1D82-4CC0-B936-B168DE0D6E08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50CE915F-4189-4F13-82F0-9E8F1015DEAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50CE915F-4189-4F13-82F0-9E8F1015DEAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50CE915F-4189-4F13-82F0-9E8F1015DEAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50CE915F-4189-4F13-82F0-9E8F1015DEAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01CDC2B8-65B8-40C2-AF70-9E558AAF0495}
+	EndGlobalSection
+EndGlobal
